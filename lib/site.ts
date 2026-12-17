@@ -24,7 +24,8 @@ export const site = {
   // TODO: fill these in once the client confirms them.
   phone: shownPhone,
   whatsapp: shownPhone.replace(/\D/g, ""), // digits only with country code. Replace if WhatsApp uses another number.
-  email: "",
+  email: "info@carepitpro.com", // the main address, used across the website and sent to Google
+  otherEmails: ["hayathrosh@carepitpro.com"], // also shown on the Contact page
   // "google" is the same hours in the format search engines read (24-hour clock).
   // e.g. { days: "Saturday to Thursday", time: "8 am to 9 pm", google: "Sa-Th 08:00-21:00" }
   hours: [] as { days: string; time: string; google: string }[],

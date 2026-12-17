@@ -26,7 +26,9 @@ export default function Contact() {
             <li><a className="text-link" href={mapLink} target="_blank" rel="noopener noreferrer">Open in Google Maps</a></li>
             {telLink && <li><a className="text-link" href={telLink}>Call {site.phone}</a></li>}
             {whatsappLink && <li><a className="text-link" href={whatsappLink} target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a></li>}
-            {site.email && <li><a className="text-link" href={`mailto:${site.email}`}>{site.email}</a></li>}
+            {[site.email, ...site.otherEmails].filter(Boolean).map((email) => (
+              <li key={email}><a className="text-link" href={`mailto:${email}`}>{email}</a></li>
+            ))}
           </ul>
           <p className="contact-faq">Have a quick question? <Link className="text-link" href="/faq">Read the common answers</Link></p>
           {site.hours.length > 0 && <dl className="hours">{site.hours.map((h) => <div key={h.days}><dt>{h.days}</dt><dd>{h.time}</dd></div>)}</dl>}

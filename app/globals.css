@@ -375,6 +375,8 @@ body:has(.floating) .footer-grid { padding-bottom: 156px; }
 .error { color: #b3261e; margin-top: 8px; font-weight: 500; }
 .form-problem { margin-top: 18px; }
 .form .small { margin-top: 18px; }
+.form .form-note { margin-top: 0; }
+.required { color: #b3261e; }
 .trap { position: absolute; left: -9999px; }
 .form-sent { position: relative; padding: 10px 0 10px 40px; align-self: start; }
 .form-sent p { margin: 16px 0 28px; }

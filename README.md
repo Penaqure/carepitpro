@@ -43,7 +43,29 @@ Contact details left empty in `lib/site.ts` stay hidden on the website.
 
 The enquiry form needs hosting that runs Node.js. Plain file-only hosting will show the pages but cannot send the email.
 
-1. Add every value from `.env.example` in the hosting settings, including the real `NEXT_PUBLIC_SITE_URL`.
+### On Vercel
+
+1. Import the GitHub repository in Vercel. The default Next.js settings are correct.
+2. Open the project's environment variables settings and add these for Production (and Preview, if you want to test the form there):
+
+   | Name | Value |
+   |---|---|
+   | `ENQUIRY_TO` | `info@carepitpro.com,hayathrosh@carepitpro.com` (separate addresses with commas) |
+   | `SMTP_HOST` | `smtpout.secureserver.net` (GoDaddy email) |
+   | `SMTP_PORT` | `465` (or `587` if your provider asks for it). Vercel blocks port 25. |
+   | `SMTP_USER` | `info@carepitpro.com` |
+   | `SMTP_PASS` | The password of that mailbox. Mark it as sensitive. |
+   | `ENQUIRY_FROM` | Optional. Only if the sender differs from `SMTP_USER` and your provider allows it. |
+   | `NEXT_PUBLIC_SITE_URL` | The real website address, starting with `https://` |
+
+3. Redeploy. Changed values only apply to new deployments.
+4. Send a test enquiry from the Contact page and check the inbox and the spam folder.
+
+If it fails, open the project's logs in Vercel and look for `/api/enquiry`. "Enquiry email is not set up" means a value is missing. "Enquiry email failed" is followed by the reason from the mail server, such as a wrong password.
+
+### On other hosting
+
+1. Add the values from `.env.example` in the hosting settings, including the real `NEXT_PUBLIC_SITE_URL`.
 2. Build with `npm run build` and start with `npm start`.
 
 The limit of 5 enquiries per visitor in 10 minutes is kept in memory, so it applies to each server separately.

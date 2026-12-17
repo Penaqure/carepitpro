@@ -5,6 +5,9 @@ import { enquiryServices } from "@/lib/content";
 import { checkEnquiry, enquiryMessage, type Enquiry, type EnquiryErrors } from "@/lib/enquiry";
 import { site, telLink, whatsappTo } from "@/lib/site";
 
+/** The star is only for the eye. Screen readers get "required" from the input itself. */
+const star = <span className="required" aria-hidden="true"> *</span>;
+
 type Status = "idle" | "sending" | "sent" | "failed";
 
 export default function EnquiryForm() {
@@ -74,7 +77,7 @@ export default function EnquiryForm() {
 
   const field = (key: keyof Enquiry, label: string, props: React.InputHTMLAttributes<HTMLInputElement>) => (
     <div className="field">
-      <label htmlFor={key}>{label}</label>
+      <label htmlFor={key}>{label}{props.required && star}</label>
       <input id={key} name={key} aria-invalid={!!errors[key]} aria-describedby={errors[key] ? `${key}-error` : undefined} {...props} />
       {errors[key] && <p className="error" id={`${key}-error`}>{errors[key]}</p>}
     </div>
@@ -82,11 +85,12 @@ export default function EnquiryForm() {
 
   return (
     <form ref={form} className="form" onSubmit={send} noValidate>
+      <p className="small wide form-note">Fields marked <span className="required">*</span> are required.</p>
       <fieldset className="field wide" aria-describedby={errors.service ? "service-error" : undefined}>
-        <legend>What do you need help with?</legend>
+        <legend>What do you need help with?{star}</legend>
         <div className="choices">
           {enquiryServices.map((s) => (
-            <label key={s.id}><input type="radio" name="service" value={s.id} /><span>{s.name}</span></label>
+            <label key={s.id}><input type="radio" name="service" value={s.id} required /><span>{s.name}</span></label>
           ))}
         </div>
         {errors.service && <p className="error" id="service-error">{errors.service}</p>}
