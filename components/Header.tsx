@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import Logo from "./Logo";
+import ServicesMenu from "./ServicesMenu";
 
 const links = [
   { href: "/about", label: "About" },
@@ -30,7 +31,7 @@ export default function Header() {
         {open ? "Close" : "Menu"}
       </button>
       <nav id="site-nav" className="nav" aria-label="Main">
-        {links.map((l) => (
+        {links.map((l) => l.href === "/services" ? <ServicesMenu key={l.href} path={path} onNavigate={() => setOpen(false)} /> : (
           <Link key={l.href} href={l.href} aria-current={path === l.href ? "page" : path.startsWith(`${l.href}/`) ? "true" : undefined} onClick={() => setOpen(false)}>{l.label}</Link>
         ))}
         <Link href="/contact" className="button" aria-current={path === "/contact" ? "page" : undefined} onClick={() => setOpen(false)}>Send an enquiry</Link>

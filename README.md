@@ -33,6 +33,7 @@ When a visitor gives an email address, pressing Reply in your inbox answers them
 | Guides (add one to the list and its page appears) | `lib/guides.ts` |
 | Privacy notice | `app/privacy/page.tsx` |
 | Photos | `public/images` (keep the same file names) |
+| Home page video | `public/video` (`services-wide.mp4` 16:9 for computers, `services-tall.mp4` 4:5 for phones) and the still pictures `public/images/video-wide.jpg` and `video-tall.jpg` |
 | Colours and styles | `app/globals.css` |
 
 Set `phone` at the top of `lib/site.ts` once: it is used for calls and WhatsApp. Until then, `npm run dev` shows a placeholder number and the published website shows none.

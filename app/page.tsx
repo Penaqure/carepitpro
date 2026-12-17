@@ -4,6 +4,7 @@ import Bottles from "@/components/Bottles";
 import CallToAction from "@/components/CallToAction";
 import GuideList from "@/components/GuideList";
 import Polish from "@/components/Polish";
+import ServicesVideo from "@/components/ServicesVideo";
 import ShopTour from "@/components/ShopTour";
 import SplitHero from "@/components/SplitHero";
 import { accessories } from "@/lib/content";
@@ -28,6 +29,7 @@ export default function Home() {
           <Link className="text-link" href="/about">How a visit works</Link>
         </div>
       </section>
+      <ServicesVideo />
       <Polish />
       <ShopTour />
       <section className="home-accessories"><div className="wrap">
