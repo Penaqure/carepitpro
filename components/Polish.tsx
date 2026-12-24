@@ -100,7 +100,7 @@ export default function Polish() {
         <p>Move across the car to clear the haze and swirl marks. In the booth it takes longer: we assess the paint first, then agree how much work it needs.</p>
         <div className="actions">
           <button className="button" onClick={done ? reset : polishAll} disabled={!ready}>{done ? "Start again" : "Polish it for me"}</button>
-          <Link className="text-link" href="/contact?service=polishing">Ask about polishing</Link>
+          <Link className="text-link" href="/contact?service=ceramic">Ask about polishing</Link>
         </div>
         <p className="small">This is an illustration. Real results depend on the condition of your paint.</p>
       </div>

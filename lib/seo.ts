@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { appearance, workshop } from "./content";
 import { site } from "./site";
 
-const shareImage = { url: "/images/share-card.jpg", width: 1200, height: 630, alt: "Carepit Pro. Drive better, look greater." };
+const shareImage = { url: "/images/share-card.jpg", width: 1200, height: 630, alt: "Carepit Pro. Drive better, drive protected." };
 
 /** Title, description, canonical address and link preview for one page. */
 export function pageMeta({ title, description, path, type = "website" }: { title: string; description: string; path: string; type?: "website" | "article" }): Metadata {

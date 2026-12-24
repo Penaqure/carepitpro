@@ -49,13 +49,13 @@ export default async function ServicePage({ params }: Props) {
         <div><h2>What it usually includes</h2><ul>{s.covers.map((c) => <li key={c}>{c}</li>)}</ul></div>
         <div><h2>When to think about it</h2><ul>{s.signs.map((c) => <li key={c}>{c}</li>)}</ul></div>
       </section>
-      {s.id === "ceramic" && <CoatingComparison />}
+      {s.id === "graphene" && <CoatingComparison />}
       <section className="process process-tint"><div className="wrap">
         <div className="process-head">
           <h2>How the work goes</h2>
           <h3>What to tell us</h3><p>{s.tell}</p>
           <h3>Good to know</h3><p>{s.limit}</p>
-          {s.id === "ceramic" && <p><Link className="text-link" href="/guides/coated-car-care">How to look after a coated car</Link></p>}
+          {["ceramic", "graphene"].includes(s.id) && <p><Link className="text-link" href="/guides/coated-car-care">How to look after a coated car</Link></p>}
         </div>
         <Steps steps={s.steps} />
       </div></section>

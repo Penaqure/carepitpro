@@ -13,7 +13,7 @@ import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "Carepit Pro | Oil change, detailing and ceramic coating in Abu Dhabi",
+  title: "Carepit Pro | Oil change, ceramic polishing, PPF and tinting in Abu Dhabi",
   description: site.description,
   path: "/",
 });
@@ -23,7 +23,7 @@ export default function Home() {
     <>
       <SplitHero />
       <section className="intro wrap">
-        <p className="statement">Oil changes, minor repairs, ceramic coating and car accessories, all in one shop in Mohamed Bin Zayed City.</p>
+        <p className="statement">Oil care, mechanical and electrical help, ceramic polishing, PPF, tinting and car accessories, all in one shop in Mohamed Bin Zayed City.</p>
         <div>
           <p>Every driver gets the same welcome here, whatever they drive. We explain the work in plain words, and you confirm the price before we begin.</p>
           <Link className="text-link" href="/about">How a visit works</Link>

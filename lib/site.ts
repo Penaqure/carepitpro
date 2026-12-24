@@ -18,7 +18,7 @@ export const site = {
   name: "Carepit Pro",
   url,
   description:
-    "Oil changes, minor mechanical and electrical work, ceramic coating, polishing, detailing and car accessories in Mohamed Bin Zayed City, Abu Dhabi.",
+    "Oil changes, minor mechanical and electrical work, ceramic polishing, graphene and borophene coatings, PPF, window tinting and car accessories in Mohamed Bin Zayed City, Abu Dhabi.",
   address: { area: "Mohamed Bin Zayed City", sector: "Sector 24", city: "Abu Dhabi", country: "United Arab Emirates" },
 
   // TODO: fill these in once the client confirms them.

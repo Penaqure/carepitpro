@@ -8,6 +8,14 @@ if (process.env.NODE_ENV === "production" && (!address || address.includes("exam
 const config: NextConfig = {
   images: { formats: ["image/avif", "image/webp"] },
   poweredByHeader: false,
+  // Old service pages, kept working after the paint services were renamed.
+  async redirects() {
+    return [
+      { source: "/services/ceramic-coating", destination: "/services/ceramic-polishing", permanent: true },
+      { source: "/services/polishing", destination: "/services/ceramic-polishing", permanent: true },
+      { source: "/services/detailing", destination: "/services/ppf-detailing", permanent: true },
+    ];
+  },
   async headers() {
     return [{
       source: "/:path*",

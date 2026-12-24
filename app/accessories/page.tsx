@@ -5,7 +5,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Car accessories in Abu Dhabi",
-  description: "Wipers, daytime running lights, LED bulbs, car fragrances and cabin accessories at Carepit Pro in Mohamed Bin Zayed City, Abu Dhabi.",
+  description: "Wipers, headlight bulbs, lubricants and fluids, car care accessories and 3D floor mats at Carepit Pro in Mohamed Bin Zayed City, Abu Dhabi.",
   path: "/accessories",
 });
 
@@ -14,7 +14,7 @@ export default function Accessories() {
     <>
       <header className="page-head"><div className="wrap">
         <h1>Accessories that fit your car</h1>
-        <p className="lead">Useful replacements, lighting and everyday essentials. We confirm fit and suitability before anything is installed.</p>
+        <p className="lead">Wipers, headlight bulbs, lubricants, car care accessories and 3D mats. We confirm fit and suitability before anything is installed.</p>
       </div></header>
       <ul className="accessories">
         {accessories.map((a) => (

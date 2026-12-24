@@ -1,13 +1,14 @@
 export const workshop = [
-  { id: "oil", slug: "oil-change", name: "Oil and filter changes", text: "Engine oil and filter replacement, with products matched to your vehicle's requirements and the scope we agree with you." },
-  { id: "mechanical", slug: "minor-mechanical", name: "Minor mechanical work", text: "Routine mechanical tasks, basic fault checks and practical maintenance." },
-  { id: "electrical", slug: "minor-electrical", name: "Minor electrical work", text: "Basic electrical checks and minor repairs, including work for compatible accessories." },
+  { id: "oil", slug: "oil-change", name: "Oil & Fluid Care", text: "Premium-brand engine oil matched to your vehicle's specification, a new filter and a premium assured service." },
+  { id: "mechanical", slug: "minor-mechanical", name: "Mechanical Assistance", text: "Routine mechanical tasks, basic fault checks and practical maintenance." },
+  { id: "electrical", slug: "minor-electrical", name: "Electrical Assistance", text: "Basic electrical checks and minor repairs, including work for compatible accessories." },
 ];
 
 export const appearance = [
-  { id: "ceramic", slug: "ceramic-coating", name: "Ceramic coating", text: "Surface preparation and coating as part of an agreed paint-protection service, carried out in our dedicated booth." },
-  { id: "polishing", slug: "polishing", name: "Polishing", text: "Paint-finish improvement. We assess the paint first, then agree how much work it needs." },
-  { id: "detailing", slug: "detailing", name: "Detailing", text: "Careful cleaning and finishing to keep a well-cared-for vehicle looking that way." },
+  { id: "ceramic", slug: "ceramic-polishing", name: "Ceramic polishing", text: "Machine polishing to restore the gloss, then a ceramic coating to help keep it, in our dedicated booth." },
+  { id: "graphene", slug: "graphene-borophene", name: "Graphene & Borophene", text: "Coatings with graphene or borophene in the formula. We compare the products with you before you choose." },
+  { id: "ppf", slug: "ppf-detailing", name: "PPF detailing", text: "Clear paint-protection film on the panels that take the most stone chips and scratches." },
+  { id: "tint", slug: "mirror-tinting", name: "Mirror tinting", text: "Window film for less heat, glare and more privacy, within UAE traffic rules." },
 ];
 
 /** Options in the enquiry form. The API only accepts these ids. */
@@ -66,8 +67,8 @@ export const coatingComparison = [
 
 export const accessories = [
   { id: "wipers", name: "Wipers", text: "Replacement wipers selected for fit, visibility and everyday use." },
-  { id: "drl", name: "Daytime running lights", text: "DRLs chosen for compatibility with your vehicle and suitable installation." },
-  { id: "led", name: "LED bulbs", text: "Lighting options chosen for fit, function and suitability for your vehicle." },
-  { id: "fragrance", name: "Car fragrances", text: "A selection of fragrances to give the cabin a fresh, personal touch." },
-  { id: "utility", name: "Utility accessories", text: "Practical items for everyday cabin convenience, organisation and comfort." },
+  { id: "lights", name: "Headlight bulbs and fittings", text: "Replacement and LED headlight bulbs, with the fittings to go with them, checked for fit and suitability for your vehicle." },
+  { id: "fluids", name: "Lubricants and fluids", text: "Engine oils, lubricants and everyday fluids, matched to what your vehicle's maker specifies." },
+  { id: "care", name: "Car care accessories", text: "Fragrances, organisers, phone mounts, mats and other everyday items for a tidier, fresher cabin." },
+  { id: "mats", name: "3D mats and floor essentials", text: "Fitted 3D floor mats, grip pads and other floor essentials, chosen for your make and model." },
 ] as const;

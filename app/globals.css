@@ -241,19 +241,21 @@ body:has(.floating) .footer-grid { padding-bottom: 156px; }
 .art .glow { stroke: none; fill: var(--blue); opacity: .16; }
 .art .vapour { stroke: var(--blue); stroke-width: 5; }
 .art .vapour path { stroke-dasharray: 62; }
-.art .lid { transform-box: view-box; transform-origin: 92px 92px; }
+.art .drip, .art .pad { transform-box: view-box; }
 .play .blade { animation: wipe-glass 1.1s ease-in-out 2; }
 .play .rain { animation: rain 2.2s linear; }
 .play .lamp { animation: switch-on .9s steps(1); }
 .play .glow { animation: warm 1.3s ease-out; transform-origin: 200px 82px; }
 .play .vapour path { animation: rise 2s ease-out; }
-.play .lid { animation: lid 1.5s var(--ease); }
+.play .drip { animation: drip 1.2s ease-in 2; }
+.play .pad { animation: press .9s var(--ease); transform-origin: 200px 144px; }
 @keyframes wipe-glass { 50% { transform: rotate(-52deg); } }
 @keyframes rain { 0% { opacity: 1; } 24% { opacity: 1; } 34% { opacity: 0; } 62% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes switch-on { 0% { opacity: .1; } 20% { opacity: 1; } 32% { opacity: .1; } 48% { opacity: 1; } }
 @keyframes warm { from { opacity: 0; transform: scale(.3); } }
 @keyframes rise { from { stroke-dashoffset: -62; opacity: 0; } }
-@keyframes lid { 40%, 60% { transform: rotate(-24deg); } }
+@keyframes drip { from { transform: translateY(-14px); opacity: 0; } 30% { opacity: 1; } to { transform: translateY(70px); opacity: 0; } }
+@keyframes press { 40% { transform: scale(.82); } }
 
 .about-image { position: relative; height: min(70vh, 720px); background: var(--black); }
 .about-image img { object-fit: cover; object-position: 50% 34%; }

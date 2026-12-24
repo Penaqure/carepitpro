@@ -17,16 +17,22 @@ const art: Record<string, React.ReactNode> = {
       {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => <path key={a} className="line" d="M196 50L204 34" transform={`rotate(${a} 200 100)`} />)}</g>
     <path className="accent" d="M252 24 A92 92 0 0 1 290 122 L262 112 A62 62 0 0 0 236 49Z" />
   </>,
-  led: <>
+  lights: <>
     <circle className="glow" cx="200" cy="82" r="66" /><path className="line" d="M176 124 Q150 106 150 80 A50 50 0 0 1 250 80 Q250 106 224 124Z M176 136H224 M180 148H220 M188 160H212" />
     <path className="accent lamp" d="M180 84 L192 70 L200 88 L208 70 L220 84" />
   </>,
-  fragrance: <>
+  fluids: <>
+    <path className="line" d="M132 112 H228 L240 178 H120Z M156 112V96H204V112 M228 120 L316 80 M236 136 L320 90 M132 124 Q102 124 104 148 Q106 168 124 168" />
+    <path className="accent" d="M126 146 H234" />
+    <path className="accent drip" d="M326 98 Q338 118 326 128 Q314 118 326 98Z" />
+  </>,
+  care: <>
     <path className="line" d="M150 96 H250 Q262 96 262 110 V166 Q262 178 250 178 H150 Q138 178 138 166 V110 Q138 96 150 96Z M182 96V80H218V96" /><path className="accent" d="M138 136 Q170 126 200 136 T262 136" />
     <g className="vapour"><path d="M186 68 Q176 54 186 42 T186 16" /><path d="M214 68 Q224 54 214 42 T214 16" /></g>
   </>,
-  utility: <>
-    <path className="line" d="M100 92 H300 V170 H100Z M166 92V170 M234 92V170" /><g className="lid"><path className="line" d="M92 92 H308 V72 H92Z" /><path className="accent" d="M178 72 V56 H222 V72" /></g>
+  mats: <>
+    <path className="line" d="M110 56 H290 L332 178 H68Z M126 72 H274 L308 162 H92Z M117 98 H283 M108 122 H292" />
+    <path className="accent pad" d="M174 132 H226 Q234 132 234 140 V148 Q234 156 226 156 H174 Q166 156 166 148 V140 Q166 132 174 132Z" />
   </>,
 };
 

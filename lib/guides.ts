@@ -23,7 +23,7 @@ export const guides: Guide[] = [
       { heading: "Replace hard wipers", text: "Sun dries out the rubber even if you rarely use the wipers. Blades that smear or judder need to be changed." },
       { heading: "Listen to the air conditioning", text: "Weak airflow often points to a clogged cabin filter. Air that moves well but stays warm needs a proper check." },
     ],
-    related: { label: "Minor mechanical work", href: "/services/minor-mechanical", service: "mechanical" },
+    related: { label: "Mechanical Assistance", href: "/services/minor-mechanical", service: "mechanical" },
   },
   {
     slug: "washing-off-sand",
@@ -37,7 +37,7 @@ export const guides: Guide[] = [
       { heading: "Dry it straight away", text: "Lay the towel on the panel and pull it gently. If a towel or mitt falls on the ground, do not use it again until it has been washed." },
       { heading: "What to avoid", list: ["Wiping dust off a dry car with a cloth or duster", "Brushes that have been used on other cars", "Scraping bird droppings. Soften them with water first"] },
     ],
-    related: { label: "Polishing", href: "/services/polishing", service: "polishing" },
+    related: { label: "Ceramic polishing", href: "/services/ceramic-polishing", service: "ceramic" },
   },
   {
     slug: "warning-lights",
@@ -56,7 +56,7 @@ export const guides: Guide[] = [
     sections: [
       { heading: "Before you contact us", text: "Take a photo of the dashboard and note what the car was doing when the light came on. If the car is not safe to drive, arrange recovery first." },
     ],
-    related: { label: "Minor electrical work", href: "/services/minor-electrical", service: "electrical" },
+    related: { label: "Electrical Assistance", href: "/services/minor-electrical", service: "electrical" },
   },
   {
     slug: "coated-car-care",
@@ -69,6 +69,6 @@ export const guides: Guide[] = [
       { heading: "Avoid automatic brushes", text: "They carry grit from other cars. A coating can still pick up fine scratches." },
       { heading: "When water stops beading", text: "It does not always mean the coating has worn off. A film of dirt or minerals can hide the effect. Wash the car properly first, then ask us to look at it if nothing changes." },
     ],
-    related: { label: "Ceramic coating", href: "/services/ceramic-coating", service: "ceramic" },
+    related: { label: "Ceramic polishing", href: "/services/ceramic-polishing", service: "ceramic" },
   },
 ];

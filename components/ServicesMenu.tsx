@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { appearance, workshop } from "@/lib/content";
 
-const groups = [{ name: "Drive better", items: workshop }, { name: "Look greater", items: appearance }];
+const groups = [{ name: "Drive better", items: workshop }, { name: "Drive Protected", items: appearance }];
 
 /** "Services" stays a normal link. The list opens on hover, or with the arrow button for touch and keyboard. */
 export default function ServicesMenu({ path, onNavigate }: { path: string; onNavigate: () => void }) {

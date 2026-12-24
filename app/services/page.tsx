@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Car service and detailing in Abu Dhabi",
-  description: "Oil and filter changes, minor mechanical and electrical work, ceramic coating, polishing and detailing in Mohamed Bin Zayed City, Abu Dhabi.",
+  description: "Oil and fluid care, mechanical and electrical assistance, ceramic polishing, graphene and borophene coatings, PPF and window tinting in Mohamed Bin Zayed City, Abu Dhabi.",
   path: "/services",
 });
 
@@ -39,7 +39,7 @@ export default function Services() {
         <p className="lead">Routine workshop care in one room, paint and finish in the other. We agree the scope and price with you first.</p>
       </div></header>
       <Group id="drive-better" title="Drive better" intro="Routine maintenance and practical workshop support, explained clearly and carried out with care." image="/images/workshop.jpg" alt="Gloved hands fitting a new oil filter in an engine bay" items={workshop} first />
-      <Group id="look-greater" title="Look greater" intro="Appearance work planned around the vehicle's condition and the finish you want." image="/images/polishing.jpg" alt="A machine polisher working on glossy black paint" items={appearance} flip />
+      <Group id="drive-protected" title="Drive Protected" intro="Paint, coating, film and glass work, planned around the vehicle's condition and the finish you want." image="/images/polishing.jpg" alt="A machine polisher working on glossy black paint" items={appearance} flip />
       <Bottles />
       <CallToAction title="Not sure which one you need?" text="Describe what you notice about the car, and we will suggest where to start." />
     </>

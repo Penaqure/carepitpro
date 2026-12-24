@@ -7,7 +7,7 @@ const stops = [
   { id: "all", name: "Whole shop", text: "Two rooms, about 1,650 sq ft in total.", x: 0.5, y: 0.5, z: 1 },
   { id: "booth", name: "Polishing and ceramic booth", text: "A separate room for coating, polishing and detailing.", x: 0.27, y: 0.7, z: 1.95 },
   { id: "workshop", name: "Workshop", text: "Oil changes, minor mechanical and electrical work, and routine care.", x: 0.74, y: 0.62, z: 1.75 },
-  { id: "accessories", name: "Accessories", text: "Wipers, lighting, fragrances and cabin essentials on display.", x: 0.3, y: 0.4, z: 2.2 },
+  { id: "accessories", name: "Accessories", text: "Wipers, headlight bulbs, fluids, car care accessories and 3D mats on display.", x: 0.3, y: 0.4, z: 2.2 },
   { id: "lounge", name: "Lounge and office", text: "A place to sit down and talk through the work.", x: 0.35, y: 0.18, z: 2.2 },
 ];
 
