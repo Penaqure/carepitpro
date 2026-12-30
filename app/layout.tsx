@@ -1,3 +1,4 @@
+import Reveal from "@/components/Reveal";
 import "@fontsource-variable/archivo/wdth.css";
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <Footer />
         <FloatingContact />
+        <Reveal />
         <JsonLd data={businessData} />
       </body>
     </html>

@@ -34,6 +34,34 @@ const art: Record<string, React.ReactNode> = {
     <path className="line" d="M110 56 H290 L332 178 H68Z M126 72 H274 L308 162 H92Z M117 98 H283 M108 122 H292" />
     <path className="accent pad" d="M174 132 H226 Q234 132 234 140 V148 Q234 156 226 156 H174 Q166 156 166 148 V140 Q166 132 174 132Z" />
   </>,
+  polisher: <>
+    <path className="line" d="M30 172 H370" /><path className="accent gloss" d="M50 182 H350" />
+    <g className="buff"><ellipse className="line" cx="200" cy="158" rx="72" ry="10" /><path className="line" d="M146 156 V142 H254 V156 M176 142 V104 Q176 88 192 88 H298 Q314 88 314 104 V112 Q314 122 304 122 H232 V142 M290 88 V70 H330 V88" /></g>
+    <path className="accent spark" d="M80 100 v20 M70 110 h20 M330 136 v16 M322 144 h16" />
+  </>,
+  lattice: <>
+    {[
+      "M177.5 35.0 L200.0 48.0 L200.0 74.0 L177.5 87.0 L155.0 74.0 L155.0 48.0Z",
+      "M222.5 35.0 L245.0 48.0 L245.0 74.0 L222.5 87.0 L200.0 74.0 L200.0 48.0Z",
+      "M155.0 74.0 L177.5 87.0 L177.5 113.0 L155.0 126.0 L132.5 113.0 L132.5 87.0Z",
+      "M200.0 74.0 L222.5 87.0 L222.5 113.0 L200.0 126.0 L177.5 113.0 L177.5 87.0Z",
+      "M245.0 74.0 L267.5 87.0 L267.5 113.0 L245.0 126.0 L222.5 113.0 L222.5 87.0Z",
+      "M177.5 113.0 L200.0 126.0 L200.0 152.0 L177.5 165.0 L155.0 152.0 L155.0 126.0Z",
+      "M222.5 113.0 L245.0 126.0 L245.0 152.0 L222.5 165.0 L200.0 152.0 L200.0 126.0Z",
+    ].map((d, i) => <path key={d} className={i === 3 ? "accent hex" : "line hex"} d={d} style={{ animationDelay: `${i * 0.12}s` }} />)}
+  </>,
+  film: <>
+    <path className="line" d="M40 150 V122 Q42 106 70 102 L130 96 L178 64 Q190 58 206 58 H282 Q298 58 310 70 L340 100 Q362 104 362 122 V150 M40 150 H78 M122 150 H278 M322 150 H362 M186 70 L152 96 H244 V70Z M256 70 V96 H322 L300 74 Q296 70 288 70Z" />
+    <circle className="line" cx="100" cy="150" r="22" /><circle className="line" cx="300" cy="150" r="22" />
+    <path className="accent wrap" d="M42 124 Q44 108 70 104 L132 98 L176 68" />
+    <circle className="accent stone" cx="16" cy="92" r="4" />
+  </>,
+  tint: <>
+    <g className="sun"><circle className="line" cx="54" cy="44" r="14" /><path className="line" d="M54 18 v-10 M54 70 v10 M28 44 h-10 M80 44 h10 M36 26 l-7 -7 M72 62 l7 7 M72 26 l7 -7 M36 62 l-7 7" /></g>
+    <path className="tintfill" d="M120 128 L170 66 H330 V128Z" />
+    <path className="line" d="M90 176 V118 L156 40 H338 Q360 40 360 62 V176 M120 128 L170 66 H330 V128Z" />
+    <path className="accent" d="M120 128 H330" />
+  </>,
 };
 
 /** Each drawing works once when it scrolls into view, then again on hover. */

@@ -7,7 +7,7 @@ export const workshop = [
 export const appearance = [
   { id: "ceramic", slug: "ceramic-polishing", name: "Ceramic polishing", text: "Machine polishing to restore the gloss, then a ceramic coating to help keep it, in our dedicated booth." },
   { id: "graphene", slug: "graphene-borophene", name: "Graphene & Borophene", text: "Coatings with graphene or borophene in the formula. We compare the products with you before you choose." },
-  { id: "ppf", slug: "ppf-detailing", name: "PPF detailing", text: "Clear paint-protection film on the panels that take the most stone chips and scratches." },
+  { id: "ppf", slug: "ppf-detailing", name: "PPF & Detailing", text: "Clear paint-protection film on the panels that take the most stone chips, and careful detailing inside and out." },
   { id: "tint", slug: "mirror-tinting", name: "Mirror tinting", text: "Window film for less heat, glare and more privacy, within UAE traffic rules." },
 ];
 
