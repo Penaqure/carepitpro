@@ -1,5 +1,7 @@
 import Reveal from "@/components/Reveal";
-import "@fontsource-variable/archivo/wdth.css";
+import "@fontsource/titillium-web/400.css";
+import "@fontsource/titillium-web/600.css";
+import "@fontsource/titillium-web/700.css";
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
 import FloatingContact from "@/components/FloatingContact";

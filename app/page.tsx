@@ -5,7 +5,6 @@ import CallToAction from "@/components/CallToAction";
 import GuideList from "@/components/GuideList";
 import Polish from "@/components/Polish";
 import ServicesVideo from "@/components/ServicesVideo";
-import ShopTour from "@/components/ShopTour";
 import SplitHero from "@/components/SplitHero";
 import { accessories } from "@/lib/content";
 import { guides } from "@/lib/guides";
@@ -31,11 +30,10 @@ export default function Home() {
       </section>
       <ServicesVideo />
       <Polish />
-      <ShopTour />
       <section className="home-accessories"><div className="wrap">
         <div className="home-accessories-head">
           <h2>Small things that make a difference</h2>
-          <p>Wipers, lights, fragrances and cabin essentials. Tell us the make, model and year, and we check the fit.</p>
+          <p>Wipers, headlight bulbs, fluids, car care accessories and 3D mats. Tell us the make, model and year, and we check the fit.</p>
         </div>
         <ul>{accessories.map((a) => <li key={a.id}><Link href={`/accessories#${a.id}`}><AccessoryArt id={a.id} /><h3>{a.name}</h3></Link></li>)}</ul>
       </div></section>
