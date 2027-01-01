@@ -72,3 +72,11 @@ export const accessories = [
   { id: "care", name: "Car care accessories", text: "Fragrances, organisers, phone mounts, mats and other everyday items for a tidier, fresher cabin." },
   { id: "mats", name: "3D mats and floor essentials", text: "Fitted 3D floor mats, grip pads and other floor essentials, chosen for your make and model." },
 ] as const;
+
+/** What Carepit Pro stands for. Shown on the home and about pages. */
+export const values = [
+  { name: "The right products", text: "Premium brands, matched to the specification your vehicle's maker sets. No guesswork and no cheaper substitutes." },
+  { name: "A price you agree first", text: "We explain the work and the options in plain words. Nothing starts until you have confirmed the scope and the price." },
+  { name: "Care for every car", text: "The family SUV gets the same attention as the sports car. We treat each vehicle as if it were our own." },
+  { name: "Everything in one stop", text: "Maintenance, protection and accessories under one roof in Mohamed Bin Zayed City, so one visit can cover it all." },
+];

@@ -26,7 +26,7 @@ export const businessData = {
     {
       "@type": "AutoRepair", "@id": businessId, name: site.name, description: site.description, url: site.url,
       logo: `${site.url}/icon-512.png`, image: `${site.url}${shareImage.url}`,
-      address: { "@type": "PostalAddress", streetAddress: `${site.address.sector}, ${site.address.area}`, addressLocality: site.address.city, addressRegion: site.address.city, addressCountry: "AE" },
+      address: { "@type": "PostalAddress", streetAddress: `${site.address.zone}, ${site.address.area}`, addressLocality: site.address.city, addressRegion: site.address.city, addressCountry: "AE" },
       areaServed: { "@type": "City", name: site.address.city },
       makesOffer: [...workshop, ...appearance].map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.name, url: `${site.url}/services/${s.slug}` } })),
       ...(site.phone && { telephone: site.phone }),

@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 // Blocks of a page, and the cards inside them, that slide up as they scroll into view.
 const blocks = "main > section, main > nav, main > ul > li";
-const cards = ".steps li, .others li, .guide-list li, .group dl > div, .home-accessories li, .scope li";
+const cards = ".steps li, .others li, .guide-list li, .group dl > div, .home-accessories li, .scope li, .glance li, .values dl > div";
 
 /** Only hides what is still below the screen, so nothing visible blinks, and nothing is hidden without JavaScript. */
 export default function Reveal() {

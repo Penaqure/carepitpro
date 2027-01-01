@@ -1,6 +1,7 @@
 import Image from "next/image";
 import CallToAction from "@/components/CallToAction";
 import Steps from "@/components/Steps";
+import Values from "@/components/Values";
 import { visitSteps } from "@/lib/content";
 import { pageMeta } from "@/lib/seo";
 
@@ -15,13 +16,14 @@ export default function About() {
     <>
       <header className="page-head"><div className="wrap">
         <h1>Premium care, closer to home</h1>
-        <p className="lead">Carepit Pro brings routine vehicle care, appearance services and selected accessories together in Mohamed Bin Zayed City, Sector 24.</p>
+        <p className="lead">Carepit Pro brings routine vehicle care, appearance services and selected accessories together in Mohamed Bin Zayed City, Zone 24.</p>
       </div></header>
       <div className="about-image"><Image src="/images/car-polished.jpg" alt="The front of a glossy black car under strip lights" fill preload sizes="100vw" /></div>
       <section className="purpose wrap">
         <div><h2>Why we are here</h2><p>To make dependable car care more convenient, with clear advice, careful workmanship and respect for every customer.</p></div>
         <div><h2>Where we are going</h2><p>We want to be a car care name Abu Dhabi drivers come back to, because the service is consistent and the details are right. We are starting with one strong location.</p></div>
       </section>
+      <Values title="Only the right care will do" />
       <section className="welcome"><div className="wrap">
         <h2>A premium standard with an open welcome</h2>
         <p className="lead">Whether you drive a supercar or the family SUV, you should feel equally welcome. The presentation is premium, the pricing is transparent, and the choices are based on what you need.</p>

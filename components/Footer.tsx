@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="wrap footer-grid">
         <Logo tagline className="footer-logo" />
         <address>
-          {site.address.area}, {site.address.sector}<br />{site.address.city}, {site.address.country}<br />
+          {site.address.area}, {site.address.zone}<br />{site.address.city}, {site.address.country}<br />
           <a href={mapLink} target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
         </address>
         <ul className="footer-links">

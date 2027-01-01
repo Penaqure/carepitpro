@@ -50,7 +50,7 @@ The enquiry form needs hosting that runs Node.js. Plain file-only hosting will s
 
    | Name | Value |
    |---|---|
-   | `ENQUIRY_TO` | `info@carepitpro.com,hayathrosh@carepitpro.com` (separate addresses with commas) |
+   | `ENQUIRY_TO` | `info@carepitpro.com` (separate several addresses with commas) |
    | `SMTP_HOST` | `smtpout.secureserver.net` (GoDaddy email) |
    | `SMTP_PORT` | `465` (or `587` if your provider asks for it). Vercel blocks port 25. |
    | `SMTP_USER` | `info@carepitpro.com` |
